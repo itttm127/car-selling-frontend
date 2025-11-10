@@ -1,0 +1,20 @@
+1. install react-datepicker package on package.json
+2. changed the tailwind.config.js
+3. added images
+public/images
+	auth_desktop_bg.jpg, auth_mobile_bg.jpg, request_bg.jpg, request_mobile_bg.jpg, tire_svgrepo.com.svg, 
+public/images/auth
+	desktop_sequare_1.svg, desktop_sequare_2.svg, mobile_sequare_1.svg, mobile_sequare_2.svg
+public/images/request
+	request1.svg, request2.svg, request3.svg
+4. added the class into App.css
+.react-datepicker-wrapper{
+  width: 100%;
+}
+5. added routes into router.js 
+	signin, request
+6. remove the Button component because no use on footer.js
+7. responsive header component: added the class: hidden - (12 line) 
+8. added signin component - src/pages/auth/signin.js
+9. added request details component - src/pages/request
+index.js, Imagesection.js, FormSection.js, HeaderSection.js
